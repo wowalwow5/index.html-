@@ -1235,7 +1235,9 @@ $("btnPrint").addEventListener("click", function(){
 });
 
 renderLibrary();
-  window.addEventListener("load", function(){
+</script>
+  <script>
+window.addEventListener("load", function(){
   var f = ["arNum","escapeHTML","toast","showError","hideError","matchTheme","normalizeAr","validateInput","planTime","generateLesson","renderLesson","buildDocxFromDOM","loadLibrary","renderLibrary"];
   var missing = f.filter(function(n){ return typeof window[n] !== "function"; });
   if(missing.length){
@@ -1244,6 +1246,6 @@ renderLibrary();
     alert("الملف سليم — كل الدوال موجودة");
   }
 });
-</script>
+  </script>
 </body>
 </html>
