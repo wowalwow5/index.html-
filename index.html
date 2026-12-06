@@ -1235,6 +1235,15 @@ $("btnPrint").addEventListener("click", function(){
 });
 
 renderLibrary();
+  window.addEventListener("load", function(){
+  var f = ["arNum","escapeHTML","toast","showError","hideError","matchTheme","normalizeAr","validateInput","planTime","generateLesson","renderLesson","buildDocxFromDOM","loadLibrary","renderLibrary"];
+  var missing = f.filter(function(n){ return typeof window[n] !== "function"; });
+  if(missing.length){
+    alert("دوال مفقودة: " + missing.join("، "));
+  } else {
+    alert("الملف سليم — كل الدوال موجودة");
+  }
+});
 </script>
 </body>
 </html>
